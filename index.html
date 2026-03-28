@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orbit Sprint</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="page-shell">
+        <section class="hero-card">
+            <div class="hero-copy">
+                <p class="eyebrow">Квест 2</p>
+                <h1>Orbit Sprint</h1>
+                <p class="lead">
+                    Мини-игра про пилотирование в плотном потоке. Лавируй между помехами,
+                    собирай световые ядра и продержись как можно дольше.
+                </p>
+                <div class="rules">
+                    <div>
+                        <span class="rule-label">Управление</span>
+                        <span>← →, A D или кнопки снизу</span>
+                    </div>
+                    <div>
+                        <span class="rule-label">Цель</span>
+                        <span>Уклоняться от помех и собирать ядра</span>
+                    </div>
+                    <div>
+                        <span class="rule-label">Фишка</span>
+                        <span>Скорость растет, когда набираешь очки</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="game-card">
+                <div class="hud">
+                    <div class="stat">
+                        <span class="stat-label">Очки</span>
+                        <strong id="score">0</strong>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Лучший</span>
+                        <strong id="best-score">0</strong>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-label">Скорость</span>
+                        <strong id="speed">1.0x</strong>
+                    </div>
+                </div>
+
+                <div class="canvas-frame">
+                    <canvas id="game" width="420" height="640" aria-label="Игровое поле Orbit Sprint"></canvas>
+                    <div class="overlay" id="overlay">
+                        <p class="overlay-kicker">Готов к старту?</p>
+                        <h2 id="overlay-title">Нажми Start</h2>
+                        <p id="overlay-text">
+                            Перемещай корабль по полосам, собирай световые ядра и не врежься в помехи.
+                        </p>
+                        <button id="start-button" type="button">Start Mission</button>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button id="left-button" type="button" aria-label="Влево">←</button>
+                    <button id="restart-button" type="button">Restart</button>
+                    <button id="right-button" type="button" aria-label="Вправо">→</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
